@@ -1,1 +1,1 @@
-Welcome to the nasa-latex-docs wiki!
+**Please refer to the official guide:** [NASA-LaTeX-Docs Guide](https://nasa.github.io/nasa-latex-docs)
